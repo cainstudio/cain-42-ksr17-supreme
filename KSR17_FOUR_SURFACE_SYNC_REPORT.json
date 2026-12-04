@@ -1,0 +1,93 @@
+{
+  "schema": "cain42.ksr17.four-surface-sync.v1",
+  "checked_at": "2026-12-02T04:15:50Z",
+  "bundle": "ksr17-meta-ast-rsi-2026-12-02",
+  "seal": "OMEGA-000001627",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "45a2521d7a4e6b5dead1805ecf14fc71b07f85047ea836b9d34e9b94b01758b3",
+  "huggingface_synced": true,
+  "huggingface_live_pushed_files": 26,
+  "huggingface_push_error": "",
+  "primary_https_passed": 12,
+  "primary_https_total": 12,
+  "probes": [
+    {
+      "url": "https://clawx.click/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/paper.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/paper.css",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/ksr17-supreme.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/ksr17-supreme-snapshot.json",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/evidence/ksr17-meta-ast-rsi-2026-12-02/MANIFEST.json",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/paper.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/ksr17-supreme.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/paper.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/ksr17-supreme.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://audit.cainstudio.online/",
+      "http_status": "000",
+      "ok": false,
+      "error": "curl: (6) Could not resolve host: audit.cainstudio.online"
+    }
+  ]
+}
